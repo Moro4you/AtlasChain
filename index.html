@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AtlasChain Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>AtlasChain Demo</h2>
+<div>
+<a href="#create">Create Contract</a>
+<a href="#dashboard">Dashboard</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>AtlasChain Smart Contracts (Demo)</h1>
+<p>Create and track contracts locally in your browser</p>
+</section>
+
+<section class="contract" id="create">
+<h2>Create Smart Contract</h2>
+<div class="contract-box">
+<input id="buyer" placeholder="Buyer Name">
+<input id="seller" placeholder="Seller Name">
+<input id="value" placeholder="Contract Value (€)">
+<input id="deadline" placeholder="Delivery Deadline">
+<button onclick="createContract()">Create Contract</button>
+<p id="status"></p>
+</div>
+</section>
+
+<section class="dashboard" id="dashboard">
+<h2>Dashboard</h2>
+<div id="contractsContainer"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

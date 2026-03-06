@@ -1,0 +1,16 @@
+body{margin:0;font-family:Arial;background:#f5f7fb}
+nav{background:#0f172a;color:white;display:flex;justify-content:space-between;padding:20px 40px;align-items:center}
+nav a{color:white;text-decoration:none;margin-left:25px}
+.hero{text-align:center;padding:80px 20px;background:#1e293b;color:white}
+.hero h1{font-size:42px}
+.hero p{font-size:18px}
+.contract{padding:40px 20px;text-align:center}
+.contract-box{max-width:500px;margin:auto;background:white;padding:30px;border-radius:10px;box-shadow:0 10px 20px rgba(0,0,0,0.1)}
+input{width:100%;padding:12px;margin:8px 0;border-radius:5px;border:1px solid #ccc}
+button{padding:12px 20px;border:none;background:#10b981;color:white;border-radius:5px;cursor:pointer;margin-top:10px}
+.dashboard{padding:40px 20px}
+.card{background:white;padding:20px;margin:15px auto;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);max-width:500px}
+.card h3{margin:0;font-size:20px}
+.card p{margin:5px 0}
+.card button{background:#3b82f6;color:white;padding:8px 15px;margin-top:10px;border:none;border-radius:5px;cursor:pointer}
+.card button:disabled{background:#94a3b8;cursor:not-allowed}
